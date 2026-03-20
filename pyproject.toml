@@ -1,0 +1,87 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fastener-selector"
+version = "1.0.0"
+description = "Engineering tool for systematic selection of bolts, screws, and nuts according to international standards"
+authors = [
+    { name = "DEEP_MACHINA Engineering", email = "engineering@deepmachina.dev" }
+]
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+keywords = [
+    "fasteners", "bolts", "screws", "nuts", "mechanical engineering",
+    "ISO", "ASTM", "DIN", "structural design", "corrosion"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Typing :: Typed",
+]
+dependencies = [
+    "typer>=0.12.0",
+    "rich>=13.7.0",
+    "pydantic>=2.6.0",
+    "tabulate>=0.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+    "ruff>=0.4.0",
+    "mypy>=1.10.0",
+]
+
+[project.scripts]
+fastener-selector = "fastener_selector.cli.main:app"
+
+[project.urls]
+Homepage = "https://github.com/deepmachina/fastener-selector"
+Repository = "https://github.com/deepmachina/fastener-selector"
+Issues = "https://github.com/deepmachina/fastener-selector/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fastener_selector*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "S", "B", "A", "C4", "RET", "SIM"]
+# N (pep8-naming) is excluded: engineering domain uses mixed-case identifiers
+# such as tensile_strength_MPa, proof_load_stress_MPa, ISO898_1_PropertyClass
+# which intentionally follow international standards notation (ISO, ASTM, VDI).
+ignore = [
+    "E501",   # line-too-long: long f-strings in report/CLI are intentional
+    "S110",   # try-except-pass: deliberate fallback in engine stiffness calc
+    "RET504", # unnecessary-assign-before-return: clarity over micro-optimisation
+    "SIM102", # nested-if: readability preferred over single compound condition
+    "SIM108", # ternary-operator: multi-line if/else preferred for readability
+    "F841",   # unused-variable: `before` counter is documentation-intent
+    "B008",   # typer.Option in function defaults is the required typer pattern
+    "E741",   # ambiguous variable name `l`: standard symbol for grip length (VDI 2230)
+]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --cov=fastener_selector --cov-report=term-missing"

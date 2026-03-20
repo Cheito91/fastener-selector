@@ -1,0 +1,4 @@
+grade_id,grade,proof_load_stress_MPa,hardness_min_HRB,hardness_max_HRC,material_description
+N2,Grade 2,310.0,70.0,0.0,Low or medium carbon steel.
+N5,Grade 5,586.0,89.0,32.0,Medium carbon steel case hardened or Q&T.
+N8,Grade 8,827.0,0.0,38.0,Medium carbon alloy steel Q&T.

@@ -1,0 +1,6 @@
+grade_id,grade,tensile_strength_min_MPa,proof_load_MPa,yield_strength_min_MPa,elongation_min_pct,reduction_area_min_pct,hardness_min_HRB,hardness_max_HRC,min_diameter_in,max_diameter_in,hydrogen_embrittlement_risk,cost_index,material_description
+G1,Grade 1,414.0,228.0,228.0,18.0,0.0,0.0,0.0,0.25,1.5,0,1.0,Low or medium carbon steel. General purpose low stress applications. No heat treatment required.
+G2,Grade 2,517.0,310.0,310.0,18.0,0.0,70.0,0.0,0.25,0.75,0,1.0,Low or medium carbon steel. Improved over Grade 1; no heat treatment. Common for automotive and general assembly (d <= 3/4 inch).
+G5,Grade 5,827.0,586.0,635.0,15.0,35.0,0.0,34.0,0.25,1.5,0,1.2,Medium carbon steel Q&T. Identified by 3 radial marks on head. Widely used in automotive agricultural and industrial equipment.
+G7,Grade 7,1034.0,758.0,896.0,12.0,35.0,0.0,38.0,0.25,1.5,0,1.5,Medium carbon alloy steel Q&T. Identified by 5 radial marks on head with circumferential line. Excellent for high-strength applications; roll-threaded after heat treatment.
+G8,Grade 8,1034.0,827.0,896.0,12.0,35.0,0.0,39.0,0.25,1.5,0,1.6,Medium carbon alloy steel Q&T. Identified by 6 radial marks on head. Most common high-strength SAE fastener; automotive heavy equipment.

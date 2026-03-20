@@ -1,0 +1,10 @@
+property_class,tensile_strength_min_MPa,tensile_strength_max_MPa,proof_load_stress_MPa,yield_stress_MPa,elongation_min_pct,hardness_min_HV,hardness_max_HV,hardness_max_HRC,max_diameter_mm,cost_index,material_description
+4.6,400,0,225,240,22.0,120,220,0.0,39,1.0,Low or medium carbon steel as rolled or annealed. General purpose fasteners non-structural applications.
+4.8,420,0,310,340,14.0,130,220,0.0,16,1.0,Low or medium carbon steel. Similar to 4.6 with slightly higher proof stress.
+5.6,500,0,280,300,20.0,155,220,0.0,24,1.1,Low or medium carbon steel. Used for anchor bolts and structural applications.
+5.8,520,0,380,420,10.0,160,220,0.0,16,1.1,Low or medium carbon steel.
+6.8,600,0,440,480,8.0,190,250,0.0,16,1.2,Medium carbon steel.
+8.8,800,1000,600,660,12.0,245,335,34.0,72,1.3,Medium carbon steel quenched and tempered; or medium carbon boron/manganese alloy steel Q&T. Most common high-strength structural fastener.
+9.8,900,1100,650,720,10.0,280,360,37.0,16,1.4,Medium carbon steel Q&T. Limited to nominal diameters <= 16 mm per ISO 898-1.
+10.9,1040,1240,830,940,9.0,320,380,39.0,39,1.6,Alloy steel (Cr CrMo CrMoV CrV) or boron steel Q&T. High-strength; hydrogen embrittlement risk must be considered.
+12.9,1220,1440,970,1100,8.0,385,435,44.0,39,2.0,Alloy steel (CrMo) Q&T. Very high strength; significant hydrogen embrittlement risk. Must NOT be electroplated with zinc or cadmium.

@@ -1,0 +1,7 @@
+property_class,proof_load_stress_MPa,hardness_min_HV,hardness_max_HV,max_diameter_mm,material_description
+4,510,130,302,39,Low carbon steel.
+5,580,130,302,39,Low or medium carbon steel.
+6,600,150,302,39,Medium carbon steel.
+8,800,200,353,39,Medium carbon steel Q&T.
+10,1040,290,353,39,Alloy steel Q&T.
+12,1150,295,353,39,Alloy steel Q&T.

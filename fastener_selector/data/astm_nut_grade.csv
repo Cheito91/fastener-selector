@@ -1,0 +1,4 @@
+grade_id,designation,astm_standard,proof_load_stress_MPa,hardness_min_HRC,hardness_max_HRC,material_description
+A563-A,A563 Grade A,ASTM A563,310.0,0.0,32.0,Carbon steel. General purpose.
+A563-C,A563 Grade C,ASTM A563,483.0,14.0,36.0,Carbon steel. For use with A325 bolts.
+A563-DH,A563 Grade DH,ASTM A563,724.0,24.0,36.0,Alloy steel Q&T. For use with A490 bolts.

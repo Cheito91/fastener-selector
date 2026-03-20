@@ -1,0 +1,14 @@
+material_key,fluid_contact,warning_text
+ss_304,WATER_SEA,304 SS susceptible to pitting in chloride-bearing seawater
+ss_304,CHLORINE,304 SS inadequate for chlorine environments
+ss_410,WATER_SEA,410 martensitic SS corrodes rapidly in seawater
+ss_410,ACID_WEAK,410 SS susceptible to acid environments
+carbon_steel_low,ACID_WEAK,Carbon steel corrodes rapidly in acid
+carbon_steel_low,ACID_STRONG,Carbon steel inadequate for strong acid
+carbon_steel_low,WATER_SEA,Unprotected carbon steel corrodes rapidly in seawater
+carbon_steel_medium,ACID_WEAK,Carbon steel corrodes rapidly in acid
+carbon_steel_medium,WATER_SEA,Unprotected carbon steel corrodes rapidly in seawater
+aluminium_6061_T6,ALKALI,Aluminium dissolves in strong alkali
+aluminium_6061_T6,ACID_STRONG,Aluminium corrodes in strong acid
+aluminium_2024_T4,ALKALI,Aluminium dissolves in strong alkali
+aluminium_2024_T4,WATER_SEA,2024 aluminium is susceptible to pitting corrosion in seawater
