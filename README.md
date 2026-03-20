@@ -116,56 +116,6 @@ for rank, candidate in enumerate(results.candidates[:3], start=1):
           f"Utilization: {candidate.utilization_ratio:.2%}")
 ```
 
-## Project Structure
-
-```
-fastener-selector/
-├── fastener_selector/
-│   ├── core/
-│   │   ├── models.py          # Pydantic data models (LoadCase, Environment, Fastener, ...)
-│   │   ├── constants.py       # Physical and engineering constants
-│   │   └── exceptions.py      # Domain-specific exceptions
-│   ├── standards/
-│   │   ├── iso.py             # ISO metric thread and property class data
-│   │   ├── astm.py            # ASTM bolt and stud data
-│   │   ├── sae.py             # SAE J429 / J995 grade data
-│   │   └── registry.py        # Unified standard registry
-│   ├── materials/
-│   │   ├── properties.py      # Mechanical and physical material properties
-│   │   ├── corrosion.py       # Corrosion compatibility matrix and coatings
-│   │   └── temperature.py     # Temperature effects on material properties
-│   ├── calculations/
-│   │   ├── threads.py         # Thread geometry (ISO 724, Unified)
-│   │   ├── strength.py        # Tensile, shear, combined load capacity
-│   │   ├── preload.py         # Preload, tightening torque (VDI 2230)
-│   │   ├── fatigue.py         # Fatigue life, Goodman / Gerber diagrams
-│   │   └── joint.py           # Joint stiffness, separation load, prying
-│   ├── selection/
-│   │   ├── engine.py          # Core selection algorithm and ranking logic
-│   │   ├── filters.py         # Constraint-based candidate filtering
-│   │   └── report.py          # Engineering report generation
-│   └── cli/
-│       ├── main.py            # Typer application entry point
-│       ├── prompts.py         # Interactive input prompts
-│       └── display.py         # Rich-based terminal output
-├── tests/
-│   ├── test_models.py
-│   ├── test_threads.py
-│   ├── test_strength.py
-│   ├── test_preload.py
-│   ├── test_fatigue.py
-│   ├── test_corrosion.py
-│   ├── test_selection.py
-│   └── test_cli.py
-├── docs/
-│   ├── engineering_basis.md   # Detailed technical basis and formulas
-│   └── examples.md            # Worked engineering examples
-├── pyproject.toml
-├── requirements.txt
-├── requirements-dev.txt
-├── LICENSE
-└── README.md
-```
 
 ## Engineering Basis
 
